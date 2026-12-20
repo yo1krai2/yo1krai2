@@ -1,3 +1,3 @@
 Welcome to my Account!
 
-![Ruby](./rubyWallpaper.jpg)
+<img src="animegirl.png" width="300" height="200" alt="My Account Banner!">
